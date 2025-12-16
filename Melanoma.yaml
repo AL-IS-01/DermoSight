@@ -1,0 +1,12 @@
+train: D:\AI\pfb\archive\final\train
+val: D:\AI\pfb\archive\final\val
+test: D:\AI\pfb\archive\final\test
+
+names: 
+  0: AKIEC
+  1: VSS
+  2: BKL
+  3: DF
+  4: MEL
+  5: NV
+  6: VASC

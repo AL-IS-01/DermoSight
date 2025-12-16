@@ -1,0 +1,10 @@
+程序运行出错: 'NoneType' object has no attribute 'conf'
+
+Traceback (most recent call last):
+  File "d:\AI\yolov10-main\yolov10-main\app_ui2.py", line 758, in <module>
+    window = MainWindow()
+             ^^^^^^^^^^^^
+  File "d:\AI\yolov10-main\yolov10-main\app_ui2.py", line 79, in __init__
+    self.model.conf = 0.85  # 设置检测置信度阈值
+    ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'conf'
